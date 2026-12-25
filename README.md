@@ -91,6 +91,8 @@ Applications that pass basic hands-on checks but need more evidence for a main-l
 - [Pipe Flow Wizard](https://www.pipeflow.com/pipe-flow-wizard-software) - Calculates pressure loss, flow rate, pipe diameter, and pipe length for liquids and gases in a single length of pipe between a start and end elevation, with fittings to represent valves and bends. `Windows` `macOS` `iOS` `iPadOS` · **Price:** Trial; £95 one-time · **License:** Proprietary.
 - [SkyCiv Free Engineering Tools](https://skyciv.com/free-tools/) - Browser calculators for beams, trusses, frames, shafts, wind loads, foundations, base plates, inertia, and timber design. `Web` · **Price:** Free tools; optional paid platform · **License:** Proprietary.
 
+- [Generator Size Calculator](https://generator-size-calculator-sigma.vercel.app/) - Sizes a home backup generator from the appliances you pick: running watts, biggest motor-start surge, propane derate, and the size class to buy. `Web` · **Price:** Free · **License:** Proprietary.
+
 [Explore emerging calculators in this category](emerging.md#engineering-and-construction).
 
 ### Health and Fitness
